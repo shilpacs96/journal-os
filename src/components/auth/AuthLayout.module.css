@@ -1,0 +1,39 @@
+.authLayout {
+  width: 100%;
+  min-height: 100vh;
+
+  display: grid;
+  grid-template-columns: 58% 42%;
+
+  background: #0c0c8f;
+}
+
+.leftPanel {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 80px;
+}
+
+.rightPanel {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 60px;
+}
+
+@media (max-width: 1100px) {
+  .authLayout {
+    grid-template-columns: 1fr;
+  }
+
+  .leftPanel {
+    display: none;
+  }
+
+  .rightPanel {
+    padding: 40px 24px;
+  }
+}

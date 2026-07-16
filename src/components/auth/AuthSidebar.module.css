@@ -1,0 +1,52 @@
+.sidebar {
+  width: 100%;
+  max-width: 540px;
+
+  color: white;
+}
+
+.logo {
+  display: inline-block;
+
+  margin-bottom: 40px;
+
+  color: #ffd21e;
+
+  letter-spacing: 6px;
+
+  font-size: 18px;
+
+  font-weight: 700;
+}
+
+.sidebar h1 {
+  font-size: 92px;
+
+  line-height: 0.92;
+
+  font-weight: 900;
+
+  margin-bottom: 40px;
+}
+
+.sidebar p {
+  max-width: 520px;
+
+  font-size: 24px;
+
+  line-height: 1.8;
+
+  color: #e5e7eb;
+
+  margin-bottom: 70px;
+}
+
+blockquote {
+  border-left: 2px solid rgba(255, 255, 255, 0.35);
+
+  padding-left: 18px;
+
+  font-style: italic;
+
+  color: #bfc8e5;
+}
