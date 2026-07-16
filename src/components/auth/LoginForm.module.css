@@ -1,0 +1,106 @@
+.card {
+  width: 100%;
+  max-width: 460px;
+
+  background: #111017;
+
+  border-radius: 28px;
+
+  padding: 48px;
+
+  color: white;
+
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+.tabs {
+  display: flex;
+
+  gap: 28px;
+
+  margin-bottom: 40px;
+}
+
+.tabs a {
+  color: #707070;
+
+  text-decoration: none;
+
+  font-weight: 600;
+}
+
+.active {
+  color: #fff;
+
+  position: relative;
+
+  font-weight: 700;
+}
+
+.active::after {
+  content: "";
+
+  position: absolute;
+
+  bottom: -10px;
+
+  left: 0;
+
+  width: 42px;
+
+  height: 3px;
+
+  border-radius: 5px;
+
+  background: #ffd33d;
+}
+
+.card h1 {
+  font-size: 52px;
+
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #9f9f9f;
+
+  margin-bottom: 32px;
+}
+
+.options {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 28px;
+}
+
+.forgot {
+  background: none;
+
+  border: none;
+
+  color: #ffd33d;
+
+  cursor: pointer;
+}
+
+.footer {
+  margin-top: 26px;
+
+  text-align: center;
+
+  color: #8d8d8d;
+}
+
+.footer a {
+  color: #ffd33d;
+
+  text-decoration: none;
+
+  margin-left: 8px;
+
+  font-weight: 600;
+}

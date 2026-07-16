@@ -1,0 +1,23 @@
+.divider {
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+  margin: 30px 0;
+}
+
+.divider span {
+  flex: 1;
+
+  height: 1px;
+
+  background: #2f2f2f;
+}
+
+.divider p {
+  color: #888;
+
+  font-size: 13px;
+}

@@ -1,0 +1,17 @@
+.container {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  color: #cfcfcf;
+
+  font-size: 14px;
+
+  cursor: pointer;
+}
+
+.container input {
+  accent-color: #ffd21f;
+}

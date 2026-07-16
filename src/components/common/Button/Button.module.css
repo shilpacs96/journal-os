@@ -1,0 +1,32 @@
+.button {
+  height: 56px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.primary {
+  background: #ffd21f;
+  color: #000;
+}
+
+.primary:hover {
+  background: #ffc800;
+}
+
+.secondary {
+  background: #1f1f1f;
+  color: white;
+  border: 1px solid #2f2f2f;
+}
+
+.secondary:hover {
+  background: #2b2b2b;
+}
