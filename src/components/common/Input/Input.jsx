@@ -1,6 +1,6 @@
-import styles from "./AuthInput.module.css";
+import styles from "./Input.module.css";
 
-function AuthInput({
+function Input({
   label,
   type = "text",
   placeholder,
@@ -27,4 +27,4 @@ function AuthInput({
   );
 }
 
-export default AuthInput;
+export default Input;
