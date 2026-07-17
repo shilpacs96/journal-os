@@ -1,0 +1,55 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top h4 {
+  font-size: 18px;
+  color: var(--color-text);
+}
+
+.top p {
+  margin-top: 4px;
+  color: var(--color-text-secondary);
+  font-size: 14px;
+}
+
+.mood {
+  font-size: 32px;
+}
+
+.preview {
+  line-height: 1.7;
+  color: var(--color-text-secondary);
+
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+
+  overflow: hidden;
+}
+
+.button {
+  width: max-content;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  border: none;
+
+  background: none;
+
+  color: var(--color-primary);
+
+  cursor: pointer;
+
+  font-weight: 600;
+}

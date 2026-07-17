@@ -1,0 +1,40 @@
+:root {
+  /* ===== Brand Colors ===== */
+  --color-primary: #0e0eb8;
+  --color-primary-hover: #1717b8;
+
+  --color-accent: #ffd21f;
+  --color-accent-hover: #ffc800;
+
+  /* ===== Background ===== */
+  --color-background: #f5f7fb;
+  --color-surface: #ffffff;
+  --color-sidebar: #111827;
+
+  /* ===== Text ===== */
+  --color-text: #111827;
+  --color-text-secondary: #6b7280;
+
+  /* ===== Border ===== */
+  --color-border: #e5e7eb;
+
+  /* ===== Status ===== */
+  --color-success: #22c55e;
+  --color-danger: #ef4444;
+
+  /* ===== Radius ===== */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  /* ===== Shadows ===== */
+  --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.08);
+  --shadow-hover: 0 16px 40px rgba(12, 12, 143, 0.08);
+
+  /* ===== Sidebar ===== */
+  --sidebar-width: 280px;
+
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-danger: #ef4444;
+}

@@ -1,0 +1,45 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.button {
+  border: none;
+  background: #f8f9fc;
+  border: 1px solid var(--color-border);
+
+  border-radius: 14px;
+
+  padding: 18px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+
+.button:hover {
+  background: var(--color-primary);
+  color: white;
+
+  transform: translateY(-3px);
+}
+
+.button svg {
+  color: var(--color-primary);
+  transition: color 0.25s ease;
+}
+
+.button:hover svg {
+  color: white;
+}
+
+.button span {
+  font-size: 14px;
+  font-weight: 500;
+}

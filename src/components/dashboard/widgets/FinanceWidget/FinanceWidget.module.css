@@ -1,0 +1,71 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.stats {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.row span {
+  color: var(--color-text-secondary);
+}
+
+.row strong {
+  color: var(--color-text);
+}
+
+.green {
+  color: var(--color-success);
+}
+
+.progressBar {
+  height: 8px;
+
+  background: #e5e7eb;
+
+  border-radius: 999px;
+
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+
+  background: var(--color-success);
+
+  transition: 0.3s ease;
+}
+
+.saved {
+  font-size: 14px;
+
+  color: var(--color-text-secondary);
+}
+
+.button {
+  width: max-content;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  border: none;
+
+  background: none;
+
+  color: var(--color-primary);
+
+  cursor: pointer;
+
+  font-weight: 600;
+}

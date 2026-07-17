@@ -1,0 +1,55 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.progressHeader {
+  display: flex;
+  justify-content: space-between;
+
+  font-size: 14px;
+
+  color: var(--color-text-secondary);
+}
+
+.progressBar {
+  height: 10px;
+
+  background: #ececec;
+
+  border-radius: 999px;
+
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+
+  background: var(--color-primary);
+
+  border-radius: 999px;
+
+  transition: 0.3s ease;
+}
+
+.taskList {
+  display: flex;
+  flex-direction: column;
+
+  gap: 18px;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  font-size: 15px;
+}
+
+.completed {
+  color: #999;
+  text-decoration: line-through;
+}
