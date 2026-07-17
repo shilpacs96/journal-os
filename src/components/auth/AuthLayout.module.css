@@ -4,7 +4,7 @@
 
   display: grid;
   grid-template-columns: 58% 42%;
-
+  overflow: hidden;
   background: #0c0c8f;
 }
 

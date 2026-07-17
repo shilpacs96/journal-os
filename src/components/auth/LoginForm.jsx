@@ -3,6 +3,8 @@ import { useState } from "react";
 
 import styles from "./LoginForm.module.css";
 
+import AuthCard from "./AuthCard";
+
 import Input from "../common/Input/Input";
 import PasswordInput from "../common/PasswordInput/PasswordInput";
 import Button from "../common/Button/Button";
@@ -28,67 +30,70 @@ function LoginForm() {
 
   function handleSubmit(e) {
     e.preventDefault();
-
     console.log(formData);
   }
 
   return (
-    <div className={styles.card}>
-      <div className={styles.tabs}>
-        <span className={styles.active}>Sign In</span>
+    <AuthCard>
+      <div className={styles.header}>
+        <div className={styles.tabs}>
+          <span className={styles.active}>Sign In</span>
 
-        <Link to="/signup">Sign Up</Link>
+          <Link to="/signup">Sign Up</Link>
+        </div>
+
+        <h1>Welcome Back</h1>
+
+        <p>Sign in to continue your journaling journey.</p>
       </div>
 
-      <h1>Welcome back</h1>
-
-      <p className={styles.subtitle}>
-        Sign in to continue your journaling experience.
-      </p>
-
-      <form onSubmit={handleSubmit}>
-        <Input
-          label="Email"
-          type="email"
-          placeholder="Email address"
-          name="email"
-          value={formData.email}
-          onChange={handleChange}
-        />
-
-        <PasswordInput
-          label="Password"
-          placeholder="Password"
-          name="password"
-          value={formData.password}
-          onChange={handleChange}
-        />
-
-        <div className={styles.options}>
-          <Checkbox
-            label="Remember me"
-            checked={formData.remember}
-            name="remember"
+      <div className={styles.body}>
+        <form onSubmit={handleSubmit}>
+          <Input
+            label="Email"
+            name="email"
+            type="email"
+            placeholder="Email Address"
+            value={formData.email}
             onChange={handleChange}
           />
 
-          <button type="button" className={styles.forgot}>
-            Forgot Password?
-          </button>
-        </div>
+          <PasswordInput
+            label="Password"
+            name="password"
+            placeholder="Password"
+            value={formData.password}
+            onChange={handleChange}
+          />
 
-        <Button type="submit">Sign In</Button>
-      </form>
+          <div className={styles.options}>
+            <Checkbox
+              label="Remember me"
+              name="remember"
+              checked={formData.remember}
+              onChange={handleChange}
+            />
 
-      <Divider />
+            <button type="button" className={styles.forgot}>
+              Forgot Password?
+            </button>
+          </div>
 
-      <SocialLogin />
+          <Button type="submit">Sign In</Button>
+        </form>
+      </div>
 
-      <p className={styles.footer}>
-        Don't have an account?
-        <Link to="/signup">Sign Up</Link>
-      </p>
-    </div>
+      <div className={styles.footer}>
+        <Divider />
+
+        <SocialLogin />
+
+        <p className={styles.bottomText}>
+          Don't have an account?
+          <Link to="/signup">Sign Up</Link>
+        </p>
+      </div>
+    </AuthCard>
   );
 }
 
