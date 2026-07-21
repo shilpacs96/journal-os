@@ -4,6 +4,7 @@ import Login from "../pages/Auth/Login";
 import Signup from "../pages/Auth/Signup";
 import Dashboard from "../pages/Dashboard/Dashboard";
 import AppLayout from "../components/layout/AppLayout/AppLayout";
+import Habits from "../pages/Habits/Habits";
 
 function AppRouter() {
   return (
@@ -16,6 +17,14 @@ function AppRouter() {
         element={
           <AppLayout>
             <Dashboard />
+          </AppLayout>
+        }
+      />
+      <Route
+        path="/habits"
+        element={
+          <AppLayout>
+            <Habits />
           </AppLayout>
         }
       />

@@ -1,0 +1,25 @@
+.cell {
+  width: 28px;
+
+  height: 28px;
+
+  border-radius: 8px;
+
+  border: 1px solid var(--color-border);
+
+  background: white;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.cell:hover {
+  border-color: var(--color-primary);
+
+  background: #eef2ff;
+}
+.completed {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+}

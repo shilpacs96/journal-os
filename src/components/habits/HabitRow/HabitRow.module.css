@@ -1,0 +1,31 @@
+.row {
+  display: grid;
+
+  grid-template-columns:
+    220px
+    1fr;
+
+  padding: 14px 0;
+
+  border-bottom: 1px solid #f4f4f4;
+}
+
+.title {
+  position: sticky;
+  left: 0;
+  background: white;
+  z-index: 5;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 600;
+}
+
+.cells {
+  display: grid;
+
+  grid-template-columns: repeat(31, 32px);
+
+  gap: 8px;
+}

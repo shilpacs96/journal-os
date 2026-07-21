@@ -1,0 +1,26 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.button {
+  width: 40px;
+  height: 40px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: var(--color-primary);
+  color: white;
+
+  cursor: pointer;
+
+  font-size: 16px;
+}
+
+.button:hover {
+  opacity: 0.9;
+}
